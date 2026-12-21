@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "normal-sneaking",
+	"version": "${version}",
+	"name": "Normal Sneaking",
+	"description": "Restores the normal 1.8 eye height when sneaking!",
+	"authors": ["Matthew"],
+	"contact": {
+		"homepage": "https://github.com/PeakDominance/NormalSneaking",
+		"email": "peakdominance1@gmail.com"
+	},
+	"license": "MIT",
+	"icon": "assets/normal-sneaking/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["me.peakdominance.NormalSneaking"]
+	},
+	"mixins": ["normal-sneaking.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -17,7 +17,7 @@ public abstract class EntityMixin {
     @ModifyReturnValue(method = "getEyeHeight()F", at = @At("RETURN"))
     // Changes the eyeHeight to 1.54f (pre 1.9 value) when crouching and not under a slab or something
     private float modify(float original) {
-        if (this.hasPose(Pose.CROUCHING) && this.getType() == EntityTypes.PLAYER && ((PlayerMixinInterface) this).canPlayerFitWithinBlocksAndEntitiesWhen(Pose.STANDING)) {
+        if (this.hasPose(Pose.CROUCHING) && this.getType() == EntityTypes.PLAYER && ((PlayerMixinInterface) this).normal_sneaking$canPlayerFitWithinBlocksAndEntitiesWhen(Pose.STANDING)) {
             return 1.54f;
         } else return original;
     }

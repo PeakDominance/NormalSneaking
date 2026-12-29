@@ -13,7 +13,7 @@
 	"icon": "assets/normal-sneaking/icon.png",
 	"environment": "*",
 	"entrypoints": {
-		"main": ["me.peakdominance.NormalSneaking"]
+		"main": ["me.peakdominance.normalsneaking.NormalSneaking"]
 	},
 	"mixins": ["normal-sneaking.mixins.json"],
 	"depends": {

@@ -1,6 +1,6 @@
-package me.peakdominance.mixin;
+package me.peakdominance.normalsneaking.mixin;
 
-import me.peakdominance.PlayerMixinInterface;
+import me.peakdominance.normalsneaking.PlayerMixinInterface;
 import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.player.Player;
 import org.spongepowered.asm.mixin.Mixin;

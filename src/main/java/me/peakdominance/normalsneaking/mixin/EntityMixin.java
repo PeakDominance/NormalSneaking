@@ -1,7 +1,7 @@
-package me.peakdominance.mixin;
+package me.peakdominance.normalsneaking.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import me.peakdominance.PlayerMixinInterface;
+import me.peakdominance.normalsneaking.PlayerMixinInterface;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;

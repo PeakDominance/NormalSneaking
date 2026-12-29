@@ -1,4 +1,4 @@
-package me.peakdominance;
+package me.peakdominance.normalsneaking;
 
 import net.minecraft.world.entity.Pose;
 

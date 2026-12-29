@@ -1,4 +1,4 @@
-package me.peakdominance;
+package me.peakdominance.normalsneaking;
 
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
